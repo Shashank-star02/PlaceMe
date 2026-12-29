@@ -1,0 +1,11 @@
+﻿venv/
+.venv/
+.venv_new/
+__pycache__/
+*.pyc
+.env
+backend/.env
+*.db
+node_modules/
+dist/
+dist-ssr/
